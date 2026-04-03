@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rahul Gupta and Associates</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="container">
+        <h1>Rahul Gupta and Associates</h1>
+        <p>Tax Professionals & Financial Advisors</p>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="services.html">Services</a>
+        </nav>
+    </div>
+</header>
+
+<section class="hero">
+    <div class="container">
+        <h2>Your Trusted Partner in Tax & Compliance</h2>
+        <p>Providing expert solutions in Income Tax, GST, and Financial Advisory</p>
+        <a href="services.html" class="btn">Explore Services</a>
+    </div>
+</section>
+
+<section class="about container">
+    <h2>About Us</h2>
+    <p>
+        Rahul Gupta and Associates is a professional tax consultancy firm dedicated to delivering
+        reliable and efficient financial solutions. With deep expertise in taxation and compliance,
+        we help individuals and businesses stay compliant while optimizing their financial position.
+    </p>
+</section>
+
+<section class="why container">
+    <h2>Why Choose Us</h2>
+    <ul>
+        <li>✔ Expert Tax Consultation</li>
+        <li>✔ Timely Compliance & Filing</li>
+        <li>✔ Personalized Client Support</li>
+        <li>✔ Transparent & Ethical Practices</li>
+    </ul>
+</section>
+
+<footer>
+    <p>© 2026 Rahul Gupta and Associates | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
